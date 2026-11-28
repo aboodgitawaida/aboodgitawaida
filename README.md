@@ -7,3 +7,4 @@ Student at the University of Toronto Mississauga building full-stack web apps, M
 - **[LotPulse](https://github.com/aboodgitawaida/LotPulse)**: live, student-reported parking enforcement alerts · [live](https://lotpulse-utm.vercel.app)
 - **[Basil](https://github.com/aboodgitawaida/Basil)**: pixel-art kitchen game that suggests recipes · [play](https://basil-cat.vercel.app)
 - **[Emblem](https://github.com/aboodgitawaida/Emblem)**: macOS menu bar player that morphs into the artist's logo
+- **[Jarvis](https://github.com/aboodgitawaida/Jarvis)**: your own AI assistant for the Mac: hold a key, talk or type, and it runs your day · [install](https://github.com/aboodgitawaida/Jarvis#get-jarvis)
